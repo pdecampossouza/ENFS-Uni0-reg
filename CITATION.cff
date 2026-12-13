@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the original Sensors article when using this reference implementation."
+title: "ENFS-Uni0-reg: Python Reference Implementation"
+type: software
+authors:
+  - family-names: "de Campos Souza"
+    given-names: "Paulo Vitor"
+preferred-citation:
+  type: article
+  title: "An Explainable Evolving Fuzzy Neural Network to Predict the k Barriers for Intrusion Detection Using a Wireless Sensor Network"
+  authors:
+    - family-names: "de Campos Souza"
+      given-names: "Paulo Vitor"
+    - family-names: Lughofer
+      given-names: Edwin
+    - family-names: Batista
+      given-names: "Huoston Rodrigues"
+  journal: Sensors
+  year: 2022
+  volume: 22
+  issue: 14
+  doi: 10.3390/s22145446

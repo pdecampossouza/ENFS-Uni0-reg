@@ -1,0 +1,14 @@
+{
+  "ridge_comparisons": 12,
+  "rls_comparisons": 120,
+  "ridge_max_coefficient_error": 4.620523408327415e-11,
+  "rls_max_coefficient_error": 5.0373594184804915e-11,
+  "structure_checks": 115,
+  "causal_prefix_predictions": 61,
+  "explanation_max_error": 2.398081733190338e-14,
+  "operator_max_error": 0.0,
+  "bounded_memory_max": 64,
+  "degenerate_cases": 9,
+  "window_equivalence_predictions": 115,
+  "window_equivalence_max_error": 0.0
+}

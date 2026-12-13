@@ -1,0 +1,9 @@
+{
+  "batch_checks": 5,
+  "export_checks": 160,
+  "online_snapshots": 15,
+  "max_export_prediction_error": 1.0658141036401503e-13,
+  "max_batch_coefficient_error": 7.146915947942034e-09,
+  "categorical_display_check": true,
+  "constant_feature_check": true
+}

@@ -1,0 +1,504 @@
+{
+  "target": "number of barriers",
+  "bias": 233.46508238578272,
+  "rules": [
+    {
+      "id": 0,
+      "operator": "AND",
+      "support": 9,
+      "target": "number of barriers",
+      "coefficient": 35.91633273419437,
+      "antecedents": [
+        {
+          "feature": "Area",
+          "label": "high (level 8 of 11)",
+          "rank": 8,
+          "n_levels": 11,
+          "center": 27430.555555555555,
+          "sigma": 8269.967908500172,
+          "weight": 1
+        },
+        {
+          "feature": "Sensing Range",
+          "label": "high (level 8 of 11)",
+          "rank": 8,
+          "n_levels": 11,
+          "center": 30.555555555555557,
+          "sigma": 3.9225859451351632,
+          "weight": 0.6942138415798302
+        },
+        {
+          "feature": "Transmission Range",
+          "label": "high (level 8 of 11)",
+          "rank": 8,
+          "n_levels": 11,
+          "center": 61.111111111111114,
+          "sigma": 7.8451718902703265,
+          "weight": 0.6942138415798302
+        },
+        {
+          "feature": "Number of Sensor nodes",
+          "label": "high (level 8 of 11)",
+          "rank": 8,
+          "n_levels": 11,
+          "center": 286.6666666666667,
+          "sigma": 47.07103134162196,
+          "weight": 0.6942138464022483
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "operator": "OR",
+      "support": 11,
+      "target": "number of barriers",
+      "coefficient": -19.570405930650427,
+      "antecedents": [
+        {
+          "feature": "Area",
+          "label": "low (level 4 of 11)",
+          "rank": 4,
+          "n_levels": 11,
+          "center": 10852.272727272728,
+          "sigma": 6744.4800043486275,
+          "weight": 1
+        },
+        {
+          "feature": "Sensing Range",
+          "label": "high (level 9 of 11)",
+          "rank": 9,
+          "n_levels": 11,
+          "center": 32.72727272727273,
+          "sigma": 3.1990211769879835,
+          "weight": 0.6942138415798302
+        },
+        {
+          "feature": "Transmission Range",
+          "label": "high (level 9 of 11)",
+          "rank": 9,
+          "n_levels": 11,
+          "center": 65.45454545454545,
+          "sigma": 6.398042353975967,
+          "weight": 0.6942138415798302
+        },
+        {
+          "feature": "Number of Sensor nodes",
+          "label": "high (level 9 of 11)",
+          "rank": 9,
+          "n_levels": 11,
+          "center": 312.72727272727275,
+          "sigma": 38.388254123855795,
+          "weight": 0.6942138464022483
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "operator": "OR",
+      "support": 17,
+      "target": "number of barriers",
+      "coefficient": 80.20236528046608,
+      "antecedents": [
+        {
+          "feature": "Area",
+          "label": "medium (level 5 of 11)",
+          "rank": 5,
+          "n_levels": 11,
+          "center": 14448.529411764706,
+          "sigma": 10102.871828803514,
+          "weight": 1
+        },
+        {
+          "feature": "Sensing Range",
+          "label": "very high (level 11 of 11)",
+          "rank": 11,
+          "n_levels": 11,
+          "center": 38.05882352941177,
+          "sigma": 4.791963340079486,
+          "weight": 0.6942138415798302
+        },
+        {
+          "feature": "Transmission Range",
+          "label": "very high (level 11 of 11)",
+          "rank": 11,
+          "n_levels": 11,
+          "center": 76.11764705882354,
+          "sigma": 9.583926680158973,
+          "weight": 0.6942138415798302
+        },
+        {
+          "feature": "Number of Sensor nodes",
+          "label": "very high (level 11 of 11)",
+          "rank": 11,
+          "n_levels": 11,
+          "center": 376.70588235294116,
+          "sigma": 57.50356008095383,
+          "weight": 0.6942138464022483
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "operator": "AND",
+      "support": 16,
+      "target": "number of barriers",
+      "coefficient": -29.723717475032373,
+      "antecedents": [
+        {
+          "feature": "Area",
+          "label": "very high (level 10 of 11)",
+          "rank": 10,
+          "n_levels": 11,
+          "center": 43593.75000000001,
+          "sigma": 13725.657645206968,
+          "weight": 1
+        },
+        {
+          "feature": "Sensing Range",
+          "label": "very high (level 10 of 11)",
+          "rank": 10,
+          "n_levels": 11,
+          "center": 35.3125,
+          "sigma": 6.510312054716328,
+          "weight": 0.6942138415798302
+        },
+        {
+          "feature": "Transmission Range",
+          "label": "very high (level 10 of 11)",
+          "rank": 10,
+          "n_levels": 11,
+          "center": 70.625,
+          "sigma": 13.020624109432656,
+          "weight": 0.6942138415798302
+        },
+        {
+          "feature": "Number of Sensor nodes",
+          "label": "very high (level 10 of 11)",
+          "rank": 10,
+          "n_levels": 11,
+          "center": 343.75,
+          "sigma": 78.12374465659593,
+          "weight": 0.6942138464022483
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "operator": "AND",
+      "support": 3,
+      "target": "number of barriers",
+      "coefficient": -64.69207717819485,
+      "antecedents": [
+        {
+          "feature": "Area",
+          "label": "medium (level 6 of 11)",
+          "rank": 6,
+          "n_levels": 11,
+          "center": 15000,
+          "sigma": 2981.5792286453525,
+          "weight": 1
+        },
+        {
+          "feature": "Sensing Range",
+          "label": "medium (level 7 of 11)",
+          "rank": 7,
+          "n_levels": 11,
+          "center": 30,
+          "sigma": 1.414213562373095,
+          "weight": 0.6942138415798302
+        },
+        {
+          "feature": "Transmission Range",
+          "label": "medium (level 7 of 11)",
+          "rank": 7,
+          "n_levels": 11,
+          "center": 60,
+          "sigma": 2.82842712474619,
+          "weight": 0.6942138415798302
+        },
+        {
+          "feature": "Number of Sensor nodes",
+          "label": "medium (level 7 of 11)",
+          "rank": 7,
+          "n_levels": 11,
+          "center": 280,
+          "sigma": 16.97056274847714,
+          "weight": 0.6942138464022483
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "operator": "OR",
+      "support": 8,
+      "target": "number of barriers",
+      "coefficient": -1.6799711340782861,
+      "antecedents": [
+        {
+          "feature": "Area",
+          "label": "low (level 3 of 11)",
+          "rank": 3,
+          "n_levels": 11,
+          "center": 9140.624999999998,
+          "sigma": 5306.536158121931,
+          "weight": 1
+        },
+        {
+          "feature": "Sensing Range",
+          "label": "medium (level 5 of 11)",
+          "rank": 5,
+          "n_levels": 11,
+          "center": 25.375,
+          "sigma": 2.516980039282362,
+          "weight": 0.6942138415798302
+        },
+        {
+          "feature": "Transmission Range",
+          "label": "medium (level 5 of 11)",
+          "rank": 5,
+          "n_levels": 11,
+          "center": 50.75,
+          "sigma": 5.033960078564724,
+          "weight": 0.6942138415798302
+        },
+        {
+          "feature": "Number of Sensor nodes",
+          "label": "medium (level 5 of 11)",
+          "rank": 5,
+          "n_levels": 11,
+          "center": 224.5,
+          "sigma": 30.20376047138834,
+          "weight": 0.6942138464022483
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "operator": "AND",
+      "support": 19,
+      "target": "number of barriers",
+      "coefficient": -44.67725131613074,
+      "antecedents": [
+        {
+          "feature": "Area",
+          "label": "very low (level 2 of 11)",
+          "rank": 2,
+          "n_levels": 11,
+          "center": 9013.157894736845,
+          "sigma": 8790.723133443247,
+          "weight": 1
+        },
+        {
+          "feature": "Sensing Range",
+          "label": "very low (level 2 of 11)",
+          "rank": 2,
+          "n_levels": 11,
+          "center": 20.05263157894737,
+          "sigma": 4.169588974508208,
+          "weight": 0.6942138415798302
+        },
+        {
+          "feature": "Transmission Range",
+          "label": "very low (level 2 of 11)",
+          "rank": 2,
+          "n_levels": 11,
+          "center": 40.10526315789474,
+          "sigma": 8.339177949016417,
+          "weight": 0.6942138415798302
+        },
+        {
+          "feature": "Number of Sensor nodes",
+          "label": "very low (level 2 of 11)",
+          "rank": 2,
+          "n_levels": 11,
+          "center": 160.63157894736844,
+          "sigma": 50.035067694098494,
+          "weight": 0.6942138464022483
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "operator": "OR",
+      "support": 8,
+      "target": "number of barriers",
+      "coefficient": 47.17064886923177,
+      "antecedents": [
+        {
+          "feature": "Area",
+          "label": "medium (level 7 of 11)",
+          "rank": 7,
+          "n_levels": 11,
+          "center": 27109.375,
+          "sigma": 9209.246183887059,
+          "weight": 1
+        },
+        {
+          "feature": "Sensing Range",
+          "label": "low (level 3 of 11)",
+          "rank": 3,
+          "n_levels": 11,
+          "center": 23.25,
+          "sigma": 4.368101550802319,
+          "weight": 0.6942138415798302
+        },
+        {
+          "feature": "Transmission Range",
+          "label": "low (level 3 of 11)",
+          "rank": 3,
+          "n_levels": 11,
+          "center": 46.5,
+          "sigma": 8.736203101604637,
+          "weight": 0.6942138415798302
+        },
+        {
+          "feature": "Number of Sensor nodes",
+          "label": "low (level 3 of 11)",
+          "rank": 3,
+          "n_levels": 11,
+          "center": 199,
+          "sigma": 52.417218609627824,
+          "weight": 0.6942138464022483
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "operator": "AND",
+      "support": 3,
+      "target": "number of barriers",
+      "coefficient": -21.929361034373127,
+      "antecedents": [
+        {
+          "feature": "Area",
+          "label": "very low (level 1 of 11)",
+          "rank": 1,
+          "n_levels": 11,
+          "center": 6458.333333333332,
+          "sigma": 2686.399781824247,
+          "weight": 1
+        },
+        {
+          "feature": "Sensing Range",
+          "label": "medium (level 6 of 11)",
+          "rank": 6,
+          "n_levels": 11,
+          "center": 28.333333333333332,
+          "sigma": 1.2742049478048154,
+          "weight": 0.6942138415798302
+        },
+        {
+          "feature": "Transmission Range",
+          "label": "medium (level 6 of 11)",
+          "rank": 6,
+          "n_levels": 11,
+          "center": 56.666666666666664,
+          "sigma": 2.548409895609631,
+          "weight": 0.6942138415798302
+        },
+        {
+          "feature": "Number of Sensor nodes",
+          "label": "medium (level 6 of 11)",
+          "rank": 6,
+          "n_levels": 11,
+          "center": 260,
+          "sigma": 15.290459373657784,
+          "weight": 0.6942138464022483
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "operator": "AND",
+      "support": 13,
+      "target": "number of barriers",
+      "coefficient": -16.73202735201977,
+      "antecedents": [
+        {
+          "feature": "Area",
+          "label": "very high (level 11 of 11)",
+          "rank": 11,
+          "n_levels": 11,
+          "center": 47548.07692307693,
+          "sigma": 11744.013578946979,
+          "weight": 1
+        },
+        {
+          "feature": "Sensing Range",
+          "label": "low (level 4 of 11)",
+          "rank": 4,
+          "n_levels": 11,
+          "center": 24.076923076923077,
+          "sigma": 5.570384687575958,
+          "weight": 0.6942138415798302
+        },
+        {
+          "feature": "Transmission Range",
+          "label": "low (level 4 of 11)",
+          "rank": 4,
+          "n_levels": 11,
+          "center": 48.15384615384615,
+          "sigma": 11.140769375151915,
+          "weight": 0.6942138415798302
+        },
+        {
+          "feature": "Number of Sensor nodes",
+          "label": "low (level 4 of 11)",
+          "rank": 4,
+          "n_levels": 11,
+          "center": 208.9230769230769,
+          "sigma": 66.84461625091149,
+          "weight": 0.6942138464022483
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "operator": "OR",
+      "support": 20,
+      "target": "number of barriers",
+      "coefficient": -251.61308168876118,
+      "antecedents": [
+        {
+          "feature": "Area",
+          "label": "high (level 9 of 11)",
+          "rank": 9,
+          "n_levels": 11,
+          "center": 31000,
+          "sigma": 15068.085740801152,
+          "weight": 1
+        },
+        {
+          "feature": "Sensing Range",
+          "label": "very low (level 1 of 11)",
+          "rank": 1,
+          "n_levels": 11,
+          "center": 16.9,
+          "sigma": 7.147048453018424,
+          "weight": 0.6942138415798302
+        },
+        {
+          "feature": "Transmission Range",
+          "label": "very low (level 1 of 11)",
+          "rank": 1,
+          "n_levels": 11,
+          "center": 33.8,
+          "sigma": 14.294096906036849,
+          "weight": 0.6942138415798302
+        },
+        {
+          "feature": "Number of Sensor nodes",
+          "label": "very low (level 1 of 11)",
+          "rank": 1,
+          "n_levels": 11,
+          "center": 122.79999999999998,
+          "sigma": 85.76458143622109,
+          "weight": 0.6942138464022483
+        }
+      ]
+    }
+  ],
+  "prediction": "bias + sum(rule_activation * coefficient)",
+  "labels": "ordered distinct centers in current rule base; ordinal, snapshot-specific",
+  "categorical_features": []
+}

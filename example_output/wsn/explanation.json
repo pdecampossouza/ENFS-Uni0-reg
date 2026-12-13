@@ -1,0 +1,837 @@
+{
+  "prediction": 81.11368061466749,
+  "bias": 233.46508238578272,
+  "rules": [
+    {
+      "id": 10,
+      "operator": "OR",
+      "center": [
+        31000,
+        16.9,
+        33.8,
+        122.79999999999998
+      ],
+      "sigma": [
+        15068.085740801152,
+        7.147048453018424,
+        14.294096906036849,
+        85.76458143622109
+      ],
+      "support": 20,
+      "weights": [
+        1,
+        0.6942138415798302,
+        0.6942138415798302,
+        0.6942138464022483
+      ],
+      "memberships": [
+        0.9978002378348961,
+        0.1864101254871059,
+        0.1864101254871059,
+        0.1864101254871058
+      ],
+      "activation": 0.9985484934114172,
+      "consequent": -251.61308168876118,
+      "contribution": -251.24786364291631,
+      "linguistic_rule": "Rule 10: IF (Area is high (level 9 of 11)) with impact 1.000 OR (Sensing Range is very low (level 1 of 11)) with impact 0.694 OR (Transmission Range is very low (level 1 of 11)) with impact 0.694 OR (Number of Sensor nodes is very low (level 1 of 11)) with impact 0.694 THEN add -251.613 x rule activation to the number of barriers prediction.",
+      "antecedents": [
+        {
+          "feature": "Area",
+          "label": "high (level 9 of 11)",
+          "rank": 9,
+          "n_levels": 11,
+          "center": 31000,
+          "sigma": 15068.085740801152,
+          "weight": 1,
+          "membership": 0.9978002378348961
+        },
+        {
+          "feature": "Sensing Range",
+          "label": "very low (level 1 of 11)",
+          "rank": 1,
+          "n_levels": 11,
+          "center": 16.9,
+          "sigma": 7.147048453018424,
+          "weight": 0.6942138415798302,
+          "membership": 0.1864101254871059
+        },
+        {
+          "feature": "Transmission Range",
+          "label": "very low (level 1 of 11)",
+          "rank": 1,
+          "n_levels": 11,
+          "center": 33.8,
+          "sigma": 14.294096906036849,
+          "weight": 0.6942138415798302,
+          "membership": 0.1864101254871059
+        },
+        {
+          "feature": "Number of Sensor nodes",
+          "label": "very low (level 1 of 11)",
+          "rank": 1,
+          "n_levels": 11,
+          "center": 122.79999999999998,
+          "sigma": 85.76458143622109,
+          "weight": 0.6942138464022483,
+          "membership": 0.1864101254871058
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "operator": "OR",
+      "center": [
+        14448.529411764706,
+        38.05882352941177,
+        76.11764705882354,
+        376.70588235294116
+      ],
+      "sigma": [
+        10102.871828803514,
+        4.791963340079486,
+        9.583926680158973,
+        57.50356008095383
+      ],
+      "support": 17,
+      "weights": [
+        1,
+        0.6942138415798302,
+        0.6942138415798302,
+        0.6942138464022483
+      ],
+      "memberships": [
+        0.3058255230171442,
+        0.24313943656067866,
+        0.24313943656067866,
+        0.24313943656067866
+      ],
+      "activation": 0.6013426968152938,
+      "consequent": 80.20236528046608,
+      "contribution": 48.229106628720764,
+      "linguistic_rule": "Rule 2: IF (Area is medium (level 5 of 11)) with impact 1.000 OR (Sensing Range is very high (level 11 of 11)) with impact 0.694 OR (Transmission Range is very high (level 11 of 11)) with impact 0.694 OR (Number of Sensor nodes is very high (level 11 of 11)) with impact 0.694 THEN add +80.2024 x rule activation to the number of barriers prediction.",
+      "antecedents": [
+        {
+          "feature": "Area",
+          "label": "medium (level 5 of 11)",
+          "rank": 5,
+          "n_levels": 11,
+          "center": 14448.529411764706,
+          "sigma": 10102.871828803514,
+          "weight": 1,
+          "membership": 0.3058255230171442
+        },
+        {
+          "feature": "Sensing Range",
+          "label": "very high (level 11 of 11)",
+          "rank": 11,
+          "n_levels": 11,
+          "center": 38.05882352941177,
+          "sigma": 4.791963340079486,
+          "weight": 0.6942138415798302,
+          "membership": 0.24313943656067866
+        },
+        {
+          "feature": "Transmission Range",
+          "label": "very high (level 11 of 11)",
+          "rank": 11,
+          "n_levels": 11,
+          "center": 76.11764705882354,
+          "sigma": 9.583926680158973,
+          "weight": 0.6942138415798302,
+          "membership": 0.24313943656067866
+        },
+        {
+          "feature": "Number of Sensor nodes",
+          "label": "very high (level 11 of 11)",
+          "rank": 11,
+          "n_levels": 11,
+          "center": 376.70588235294116,
+          "sigma": 57.50356008095383,
+          "weight": 0.6942138464022483,
+          "membership": 0.24313943656067866
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "operator": "OR",
+      "center": [
+        27109.375,
+        23.25,
+        46.5,
+        199
+      ],
+      "sigma": [
+        9209.246183887059,
+        4.368101550802319,
+        8.736203101604637,
+        52.417218609627824
+      ],
+      "support": 8,
+      "weights": [
+        1,
+        0.6942138415798302,
+        0.6942138415798302,
+        0.6942138464022483
+      ],
+      "memberships": [
+        0.9519324135337545,
+        0.3030169974776464,
+        0.3030169974776464,
+        0.3030169974776464
+      ],
+      "activation": 0.9763330629862701,
+      "consequent": 47.17064886923177,
+      "contribution": 46.05426409354689,
+      "linguistic_rule": "Rule 7: IF (Area is medium (level 7 of 11)) with impact 1.000 OR (Sensing Range is low (level 3 of 11)) with impact 0.694 OR (Transmission Range is low (level 3 of 11)) with impact 0.694 OR (Number of Sensor nodes is low (level 3 of 11)) with impact 0.694 THEN add +47.1706 x rule activation to the number of barriers prediction.",
+      "antecedents": [
+        {
+          "feature": "Area",
+          "label": "medium (level 7 of 11)",
+          "rank": 7,
+          "n_levels": 11,
+          "center": 27109.375,
+          "sigma": 9209.246183887059,
+          "weight": 1,
+          "membership": 0.9519324135337545
+        },
+        {
+          "feature": "Sensing Range",
+          "label": "low (level 3 of 11)",
+          "rank": 3,
+          "n_levels": 11,
+          "center": 23.25,
+          "sigma": 4.368101550802319,
+          "weight": 0.6942138415798302,
+          "membership": 0.3030169974776464
+        },
+        {
+          "feature": "Transmission Range",
+          "label": "low (level 3 of 11)",
+          "rank": 3,
+          "n_levels": 11,
+          "center": 46.5,
+          "sigma": 8.736203101604637,
+          "weight": 0.6942138415798302,
+          "membership": 0.3030169974776464
+        },
+        {
+          "feature": "Number of Sensor nodes",
+          "label": "low (level 3 of 11)",
+          "rank": 3,
+          "n_levels": 11,
+          "center": 199,
+          "sigma": 52.417218609627824,
+          "weight": 0.6942138464022483,
+          "membership": 0.3030169974776464
+        }
+      ]
+    },
+    {
+      "id": 0,
+      "operator": "AND",
+      "center": [
+        27430.555555555555,
+        30.555555555555557,
+        61.111111111111114,
+        286.6666666666667
+      ],
+      "sigma": [
+        8269.967908500172,
+        3.9225859451351632,
+        7.8451718902703265,
+        47.07103134162196
+      ],
+      "support": 9,
+      "weights": [
+        1,
+        0.6942138415798302,
+        0.6942138415798302,
+        0.6942138464022483
+      ],
+      "memberships": [
+        0.9528803389753583,
+        0.990020609976375,
+        0.990020609976375,
+        0.990020609976375
+      ],
+      "activation": 0.9332130411555767,
+      "consequent": 35.91633273419437,
+      "contribution": 33.51759009803312,
+      "linguistic_rule": "Rule 0: IF (Area is high (level 8 of 11)) with impact 1.000 AND (Sensing Range is high (level 8 of 11)) with impact 0.694 AND (Transmission Range is high (level 8 of 11)) with impact 0.694 AND (Number of Sensor nodes is high (level 8 of 11)) with impact 0.694 THEN add +35.9163 x rule activation to the number of barriers prediction.",
+      "antecedents": [
+        {
+          "feature": "Area",
+          "label": "high (level 8 of 11)",
+          "rank": 8,
+          "n_levels": 11,
+          "center": 27430.555555555555,
+          "sigma": 8269.967908500172,
+          "weight": 1,
+          "membership": 0.9528803389753583
+        },
+        {
+          "feature": "Sensing Range",
+          "label": "high (level 8 of 11)",
+          "rank": 8,
+          "n_levels": 11,
+          "center": 30.555555555555557,
+          "sigma": 3.9225859451351632,
+          "weight": 0.6942138415798302,
+          "membership": 0.990020609976375
+        },
+        {
+          "feature": "Transmission Range",
+          "label": "high (level 8 of 11)",
+          "rank": 8,
+          "n_levels": 11,
+          "center": 61.111111111111114,
+          "sigma": 7.8451718902703265,
+          "weight": 0.6942138415798302,
+          "membership": 0.990020609976375
+        },
+        {
+          "feature": "Number of Sensor nodes",
+          "label": "high (level 8 of 11)",
+          "rank": 8,
+          "n_levels": 11,
+          "center": 286.6666666666667,
+          "sigma": 47.07103134162196,
+          "weight": 0.6942138464022483,
+          "membership": 0.990020609976375
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "operator": "OR",
+      "center": [
+        10852.272727272728,
+        32.72727272727273,
+        65.45454545454545,
+        312.72727272727275
+      ],
+      "sigma": [
+        6744.4800043486275,
+        3.1990211769879835,
+        6.398042353975967,
+        38.388254123855795
+      ],
+      "support": 11,
+      "weights": [
+        1,
+        0.6942138415798302,
+        0.6942138415798302,
+        0.6942138464022483
+      ],
+      "memberships": [
+        0.017773920680266807,
+        0.6953036056860448,
+        0.6953036056860448,
+        0.6953036056860447
+      ],
+      "activation": 0.8640229475357913,
+      "consequent": -19.570405930650427,
+      "contribution": -16.909279816672512,
+      "linguistic_rule": "Rule 1: IF (Area is low (level 4 of 11)) with impact 1.000 OR (Sensing Range is high (level 9 of 11)) with impact 0.694 OR (Transmission Range is high (level 9 of 11)) with impact 0.694 OR (Number of Sensor nodes is high (level 9 of 11)) with impact 0.694 THEN add -19.5704 x rule activation to the number of barriers prediction.",
+      "antecedents": [
+        {
+          "feature": "Area",
+          "label": "low (level 4 of 11)",
+          "rank": 4,
+          "n_levels": 11,
+          "center": 10852.272727272728,
+          "sigma": 6744.4800043486275,
+          "weight": 1,
+          "membership": 0.017773920680266807
+        },
+        {
+          "feature": "Sensing Range",
+          "label": "high (level 9 of 11)",
+          "rank": 9,
+          "n_levels": 11,
+          "center": 32.72727272727273,
+          "sigma": 3.1990211769879835,
+          "weight": 0.6942138415798302,
+          "membership": 0.6953036056860448
+        },
+        {
+          "feature": "Transmission Range",
+          "label": "high (level 9 of 11)",
+          "rank": 9,
+          "n_levels": 11,
+          "center": 65.45454545454545,
+          "sigma": 6.398042353975967,
+          "weight": 0.6942138415798302,
+          "membership": 0.6953036056860448
+        },
+        {
+          "feature": "Number of Sensor nodes",
+          "label": "high (level 9 of 11)",
+          "rank": 9,
+          "n_levels": 11,
+          "center": 312.72727272727275,
+          "sigma": 38.388254123855795,
+          "weight": 0.6942138464022483,
+          "membership": 0.6953036056860447
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "operator": "AND",
+      "center": [
+        43593.75000000001,
+        35.3125,
+        70.625,
+        343.75
+      ],
+      "sigma": [
+        13725.657645206968,
+        6.510312054716328,
+        13.020624109432656,
+        78.12374465659593
+      ],
+      "support": 16,
+      "weights": [
+        1,
+        0.6942138415798302,
+        0.6942138415798302,
+        0.6942138464022483
+      ],
+      "memberships": [
+        0.6123594195573411,
+        0.7168141338769702,
+        0.7168141338769702,
+        0.7168141338769703
+      ],
+      "activation": 0.31755253995194876,
+      "consequent": -29.723717475032373,
+      "contribution": -9.438841981010656,
+      "linguistic_rule": "Rule 3: IF (Area is very high (level 10 of 11)) with impact 1.000 AND (Sensing Range is very high (level 10 of 11)) with impact 0.694 AND (Transmission Range is very high (level 10 of 11)) with impact 0.694 AND (Number of Sensor nodes is very high (level 10 of 11)) with impact 0.694 THEN add -29.7237 x rule activation to the number of barriers prediction.",
+      "antecedents": [
+        {
+          "feature": "Area",
+          "label": "very high (level 10 of 11)",
+          "rank": 10,
+          "n_levels": 11,
+          "center": 43593.75000000001,
+          "sigma": 13725.657645206968,
+          "weight": 1,
+          "membership": 0.6123594195573411
+        },
+        {
+          "feature": "Sensing Range",
+          "label": "very high (level 10 of 11)",
+          "rank": 10,
+          "n_levels": 11,
+          "center": 35.3125,
+          "sigma": 6.510312054716328,
+          "weight": 0.6942138415798302,
+          "membership": 0.7168141338769702
+        },
+        {
+          "feature": "Transmission Range",
+          "label": "very high (level 10 of 11)",
+          "rank": 10,
+          "n_levels": 11,
+          "center": 70.625,
+          "sigma": 13.020624109432656,
+          "weight": 0.6942138415798302,
+          "membership": 0.7168141338769702
+        },
+        {
+          "feature": "Number of Sensor nodes",
+          "label": "very high (level 10 of 11)",
+          "rank": 10,
+          "n_levels": 11,
+          "center": 343.75,
+          "sigma": 78.12374465659593,
+          "weight": 0.6942138464022483,
+          "membership": 0.7168141338769703
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "operator": "AND",
+      "center": [
+        47548.07692307693,
+        24.076923076923077,
+        48.15384615384615,
+        208.9230769230769
+      ],
+      "sigma": [
+        11744.013578946979,
+        5.570384687575958,
+        11.140769375151915,
+        66.84461625091149
+      ],
+      "support": 13,
+      "weights": [
+        1,
+        0.6942138415798302,
+        0.6942138415798302,
+        0.6942138464022483
+      ],
+      "memberships": [
+        0.3274765981120801,
+        0.5681782835181652,
+        0.5681782835181652,
+        0.5681782835181651
+      ],
+      "activation": 0.11243204369684685,
+      "consequent": -16.73202735201977,
+      "contribution": -1.8812160303791237,
+      "linguistic_rule": "Rule 9: IF (Area is very high (level 11 of 11)) with impact 1.000 AND (Sensing Range is low (level 4 of 11)) with impact 0.694 AND (Transmission Range is low (level 4 of 11)) with impact 0.694 AND (Number of Sensor nodes is low (level 4 of 11)) with impact 0.694 THEN add -16.732 x rule activation to the number of barriers prediction.",
+      "antecedents": [
+        {
+          "feature": "Area",
+          "label": "very high (level 11 of 11)",
+          "rank": 11,
+          "n_levels": 11,
+          "center": 47548.07692307693,
+          "sigma": 11744.013578946979,
+          "weight": 1,
+          "membership": 0.3274765981120801
+        },
+        {
+          "feature": "Sensing Range",
+          "label": "low (level 4 of 11)",
+          "rank": 4,
+          "n_levels": 11,
+          "center": 24.076923076923077,
+          "sigma": 5.570384687575958,
+          "weight": 0.6942138415798302,
+          "membership": 0.5681782835181652
+        },
+        {
+          "feature": "Transmission Range",
+          "label": "low (level 4 of 11)",
+          "rank": 4,
+          "n_levels": 11,
+          "center": 48.15384615384615,
+          "sigma": 11.140769375151915,
+          "weight": 0.6942138415798302,
+          "membership": 0.5681782835181652
+        },
+        {
+          "feature": "Number of Sensor nodes",
+          "label": "low (level 4 of 11)",
+          "rank": 4,
+          "n_levels": 11,
+          "center": 208.9230769230769,
+          "sigma": 66.84461625091149,
+          "weight": 0.6942138464022483,
+          "membership": 0.5681782835181651
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "operator": "OR",
+      "center": [
+        9140.624999999998,
+        25.375,
+        50.75,
+        224.5
+      ],
+      "sigma": [
+        5306.536158121931,
+        2.516980039282362,
+        5.033960078564724,
+        30.20376047138834
+      ],
+      "support": 8,
+      "weights": [
+        1,
+        0.6942138415798302,
+        0.6942138415798302,
+        0.6942138464022483
+      ],
+      "memberships": [
+        0.00044123972785513766,
+        0.18484474415293803,
+        0.18484474415293803,
+        0.18484474415293803
+      ],
+      "activation": 0.33797115316163484,
+      "consequent": -1.6799711340782861,
+      "contribution": -0.5677817814626979,
+      "linguistic_rule": "Rule 5: IF (Area is low (level 3 of 11)) with impact 1.000 OR (Sensing Range is medium (level 5 of 11)) with impact 0.694 OR (Transmission Range is medium (level 5 of 11)) with impact 0.694 OR (Number of Sensor nodes is medium (level 5 of 11)) with impact 0.694 THEN add -1.67997 x rule activation to the number of barriers prediction.",
+      "antecedents": [
+        {
+          "feature": "Area",
+          "label": "low (level 3 of 11)",
+          "rank": 3,
+          "n_levels": 11,
+          "center": 9140.624999999998,
+          "sigma": 5306.536158121931,
+          "weight": 1,
+          "membership": 0.00044123972785513766
+        },
+        {
+          "feature": "Sensing Range",
+          "label": "medium (level 5 of 11)",
+          "rank": 5,
+          "n_levels": 11,
+          "center": 25.375,
+          "sigma": 2.516980039282362,
+          "weight": 0.6942138415798302,
+          "membership": 0.18484474415293803
+        },
+        {
+          "feature": "Transmission Range",
+          "label": "medium (level 5 of 11)",
+          "rank": 5,
+          "n_levels": 11,
+          "center": 50.75,
+          "sigma": 5.033960078564724,
+          "weight": 0.6942138415798302,
+          "membership": 0.18484474415293803
+        },
+        {
+          "feature": "Number of Sensor nodes",
+          "label": "medium (level 5 of 11)",
+          "rank": 5,
+          "n_levels": 11,
+          "center": 224.5,
+          "sigma": 30.20376047138834,
+          "weight": 0.6942138464022483,
+          "membership": 0.18484474415293803
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "operator": "AND",
+      "center": [
+        9013.157894736845,
+        20.05263157894737,
+        40.10526315789474,
+        160.63157894736844
+      ],
+      "sigma": [
+        8790.723133443247,
+        4.169588974508208,
+        8.339177949016417,
+        50.035067694098494
+      ],
+      "support": 19,
+      "weights": [
+        1,
+        0.6942138415798302,
+        0.6942138415798302,
+        0.6942138464022483
+      ],
+      "memberships": [
+        0.05785565993273277,
+        0.05808947386304051,
+        0.05808947386304051,
+        0.058089473863040586
+      ],
+      "activation": 0.002398823852609081,
+      "consequent": -44.67725131613074,
+      "contribution": -0.10717285612614488,
+      "linguistic_rule": "Rule 6: IF (Area is very low (level 2 of 11)) with impact 1.000 AND (Sensing Range is very low (level 2 of 11)) with impact 0.694 AND (Transmission Range is very low (level 2 of 11)) with impact 0.694 AND (Number of Sensor nodes is very low (level 2 of 11)) with impact 0.694 THEN add -44.6773 x rule activation to the number of barriers prediction.",
+      "antecedents": [
+        {
+          "feature": "Area",
+          "label": "very low (level 2 of 11)",
+          "rank": 2,
+          "n_levels": 11,
+          "center": 9013.157894736845,
+          "sigma": 8790.723133443247,
+          "weight": 1,
+          "membership": 0.05785565993273277
+        },
+        {
+          "feature": "Sensing Range",
+          "label": "very low (level 2 of 11)",
+          "rank": 2,
+          "n_levels": 11,
+          "center": 20.05263157894737,
+          "sigma": 4.169588974508208,
+          "weight": 0.6942138415798302,
+          "membership": 0.05808947386304051
+        },
+        {
+          "feature": "Transmission Range",
+          "label": "very low (level 2 of 11)",
+          "rank": 2,
+          "n_levels": 11,
+          "center": 40.10526315789474,
+          "sigma": 8.339177949016417,
+          "weight": 0.6942138415798302,
+          "membership": 0.05808947386304051
+        },
+        {
+          "feature": "Number of Sensor nodes",
+          "label": "very low (level 2 of 11)",
+          "rank": 2,
+          "n_levels": 11,
+          "center": 160.63157894736844,
+          "sigma": 50.035067694098494,
+          "weight": 0.6942138464022483,
+          "membership": 0.058089473863040586
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "operator": "AND",
+      "center": [
+        15000,
+        30,
+        60,
+        280
+      ],
+      "sigma": [
+        2981.5792286453525,
+        1.414213562373095,
+        2.82842712474619,
+        16.97056274847714
+      ],
+      "support": 3,
+      "weights": [
+        1,
+        0.6942138415798302,
+        0.6942138415798302,
+        0.6942138464022483
+      ],
+      "memberships": [
+        0.0000031917795434564217,
+        1,
+        1,
+        1
+      ],
+      "activation": 0.000003191779543443296,
+      "consequent": -64.69207717819485,
+      "contribution": -0.00020648284856021723,
+      "linguistic_rule": "Rule 4: IF (Area is medium (level 6 of 11)) with impact 1.000 AND (Sensing Range is medium (level 7 of 11)) with impact 0.694 AND (Transmission Range is medium (level 7 of 11)) with impact 0.694 AND (Number of Sensor nodes is medium (level 7 of 11)) with impact 0.694 THEN add -64.6921 x rule activation to the number of barriers prediction.",
+      "antecedents": [
+        {
+          "feature": "Area",
+          "label": "medium (level 6 of 11)",
+          "rank": 6,
+          "n_levels": 11,
+          "center": 15000,
+          "sigma": 2981.5792286453525,
+          "weight": 1,
+          "membership": 0.0000031917795434564217
+        },
+        {
+          "feature": "Sensing Range",
+          "label": "medium (level 7 of 11)",
+          "rank": 7,
+          "n_levels": 11,
+          "center": 30,
+          "sigma": 1.414213562373095,
+          "weight": 0.6942138415798302,
+          "membership": 1
+        },
+        {
+          "feature": "Transmission Range",
+          "label": "medium (level 7 of 11)",
+          "rank": 7,
+          "n_levels": 11,
+          "center": 60,
+          "sigma": 2.82842712474619,
+          "weight": 0.6942138415798302,
+          "membership": 1
+        },
+        {
+          "feature": "Number of Sensor nodes",
+          "label": "medium (level 7 of 11)",
+          "rank": 7,
+          "n_levels": 11,
+          "center": 280,
+          "sigma": 16.97056274847714,
+          "weight": 0.6942138464022483,
+          "membership": 1
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "operator": "AND",
+      "center": [
+        6458.333333333332,
+        28.333333333333332,
+        56.666666666666664,
+        260
+      ],
+      "sigma": [
+        2686.399781824247,
+        1.2742049478048154,
+        2.548409895609631,
+        15.290459373657784
+      ],
+      "support": 3,
+      "weights": [
+        1,
+        0.6942138415798302,
+        0.6942138415798302,
+        0.6942138464022483
+      ],
+      "memberships": [
+        2.10945712492541e-17,
+        0.4250966305653456,
+        0.4250966305653456,
+        0.42509663056534536
+      ],
+      "activation": 0,
+      "consequent": -21.929361034373127,
+      "contribution": 0,
+      "linguistic_rule": "Rule 8: IF (Area is very low (level 1 of 11)) with impact 1.000 AND (Sensing Range is medium (level 6 of 11)) with impact 0.694 AND (Transmission Range is medium (level 6 of 11)) with impact 0.694 AND (Number of Sensor nodes is medium (level 6 of 11)) with impact 0.694 THEN add -21.9294 x rule activation to the number of barriers prediction.",
+      "antecedents": [
+        {
+          "feature": "Area",
+          "label": "very low (level 1 of 11)",
+          "rank": 1,
+          "n_levels": 11,
+          "center": 6458.333333333332,
+          "sigma": 2686.399781824247,
+          "weight": 1,
+          "membership": 2.10945712492541e-17
+        },
+        {
+          "feature": "Sensing Range",
+          "label": "medium (level 6 of 11)",
+          "rank": 6,
+          "n_levels": 11,
+          "center": 28.333333333333332,
+          "sigma": 1.2742049478048154,
+          "weight": 0.6942138415798302,
+          "membership": 0.4250966305653456
+        },
+        {
+          "feature": "Transmission Range",
+          "label": "medium (level 6 of 11)",
+          "rank": 6,
+          "n_levels": 11,
+          "center": 56.666666666666664,
+          "sigma": 2.548409895609631,
+          "weight": 0.6942138415798302,
+          "membership": 0.4250966305653456
+        },
+        {
+          "feature": "Number of Sensor nodes",
+          "label": "medium (level 6 of 11)",
+          "rank": 6,
+          "n_levels": 11,
+          "center": 260,
+          "sigma": 15.290459373657784,
+          "weight": 0.6942138464022483,
+          "membership": 0.42509663056534536
+        }
+      ]
+    }
+  ],
+  "completeness": true,
+  "max_activation": 0.9985484934114172,
+  "max_joint_membership": 0.9528803389753583,
+  "threshold": 0.135,
+  "target_mean": 93.08661417322834,
+  "observed_target": 84
+}
